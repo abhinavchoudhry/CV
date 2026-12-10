@@ -1,112 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Abhinav Choudhry's Website</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="icon" href="changedfavicon.ico">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=Lato&family=Tangerine&display=swap" rel="stylesheet">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhinav Choudhry</title>
+  <meta name="description" content="Abhinav Choudhry is a PhD candidate in human-computer interaction at the University of Illinois Urbana-Champaign. His research is with older adults, on health apps, financial technology and AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abhinav Choudhry">
+  <meta property="og:description" content="PhD candidate in human-computer interaction at the University of Illinois Urbana-Champaign.">
+  <meta property="og:url" content="https://abhinavchoudhry.github.io/CV/">
+  <meta property="og:image" content="https://abhinavchoudhry.github.io/CV/images/abhinav.jpg">
+  <link rel="icon" href="changedfavicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Lato&family=Tangerine&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script src="js/site.js" defer></script>
 </head>
 <body>
-  <nav class="navbar navbar-expand-md navbar-dark bg-success">
-    <a class="navbar-brand" href="">Home</a>
-    
-    <ul class="navbar-nav mr-auto">
-      <li class="nav-item"><a class="nav-link" href="experiences.html">Experiences</a></li>
-      <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
-      <li class="nav-item"><a class="nav-link" href="projects.html"> Projects </a></li>
-      <li class="nav-item"><a class="nav-link" href="interests.html"> Interests </a></li>
-      <li class="nav-item"><a class="nav-link" href="games.html"> Games </a></li>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" aria-label="Main">
+    <a class="nav-home" href="index.html" aria-current="page">Home</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <ul class="nav-menu" id="site-menu">
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="writing.html">Writing &amp; Talks</a></li>
+      <li><a href="experiences.html">Experience</a></li>
+      <li><a href="interests.html">Interests</a></li>
     </ul>
-    
-  </nav>  
-  <div class="first-container">
-        <img src="images/Tiger-PNG-Image50perc.png" class = "tiger"alt=""> 
-        <img src="images/naturecropped.png" style="width:100%">
-        <h1>I am Abhinav Choudhry</h1>
-        <p style="font-size: 160%; margin-top: 0px;">a re<span class="search">search</span>er</p>
-        
-                 
+  </nav>
+
+  <header class="hero">
+    <div class="hero-art">
+      <img class="lake" src="images/hero-lake-1920.webp" srcset="images/hero-lake-960.webp 960w, images/hero-lake-1920.webp 1920w" sizes="100vw" width="1920" height="557" alt="A wooded island reflected in a lake">
+      <img class="tiger" src="images/tiger.webp" width="560" height="372" alt="A leaping tiger">
     </div>
-    <div class="middle-container">
-        <div class="profile">
-          <img src="" alt="">
-          <h2 style="font-size: 30px; color:darkgreen">Welcome to my website</h2>
-          <p style="width: 50%; margin: 0 auto;">
-            I am a multidisciplinary researcher who has worn many hats at various points of time. 
-            My current research is in Human-Computer Interaction and I also have research work in plant-based proteins.
-            I have worked full time as a Research Associate, in consumer banking as a manager of Mortgage Sales, and held internships in environmental finance, corporate finance, and telecommunications. 
-          </p>
+    <h1>I am Abhinav Choudhry</h1>
+    <p class="tagline">a re<span class="search">search</span>er</p>
+  </header>
+
+  <main id="main" class="middle-container">
+    <section class="intro">
+      <img class="headshot" src="images/abhinav.jpg" width="200" height="200" alt="Abhinav Choudhry">
+      <h2>Welcome to my website</h2>
+      <p>I am a PhD candidate in Information Sciences at the University of Illinois Urbana-Champaign, working in human-computer interaction. Much of my research is with older adults. I study how they use physical activity apps and financial technology, and I am building a mobile health app with an AI coach to help them stay active. I have also published on generative AI and social media.</p>
+      <p>Before the PhD I ran mortgage sales for Citibank in Surat for nearly four years. I then studied public administration at Cornell, with an internship in environmental finance at the Environmental Defense Fund, and after Cornell I researched alternative proteins at the Tata-Cornell Institute. I also write about quantitative finance and AI for Onyx Alpha Partners.</p>
+      <p class="profile-links">
+        <a href="https://scholar.google.com/citations?user=CkljGOQAAAAJ">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/abhinav-choudhry-98bbb723/">LinkedIn</a>
+        <a href="mailto:ac2639@cornell.edu">Email</a>
+      </p>
+    </section>
+
+    <hr>
+
+    <section class="education">
+      <h2>My Education.</h2>
+      <img class="degree-img" src="images/degree.webp" width="296" height="200" alt="" loading="lazy">
+      <div class="education-row">
+        <h3>PhD in Information Sciences (in progress)</h3>
+        <p class="where">University of Illinois Urbana-Champaign, 2020–present</p>
+        <p>Research areas: human-computer interaction, social computing, health informatics</p>
+      </div>
+      <div class="education-row">
+        <h3>Master of Public Administration</h3>
+        <p class="where">Cornell Institute for Public Affairs, Cornell University, 2016–2018</p>
+        <p>Environmental Policy, Environmental Finance &amp; Impact Investing Fellow</p>
+      </div>
+      <div class="education-row">
+        <h3>Master of Finance &amp; Control</h3>
+        <p class="where">Department of Financial Studies, University of Delhi, 2010–2012</p>
+        <p>Financial Econometrics, Business Statistics, Portfolio Management, Derivatives, Management Control Systems</p>
+      </div>
+      <div class="education-row">
+        <h3>Bachelor of Engineering</h3>
+        <p class="where">Rajiv Gandhi Technical University (RGPV), Bhopal, 2006–2010</p>
+        <p>Computer Science Engineering, Oriental Institute of Science &amp; Technology</p>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="skills">
+      <h2>My Skills.</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <img src="images/conference.webp" width="300" height="300" alt="" loading="lazy">
+          <h3>Research</h3>
+          <p>Interviews, co-design, surveys and experiments, and evaluating LLM and RAG systems</p>
         </div>
-        <hr>
-        <div class="education">
-          <h2 style="margin: 0 auto;">My Education.</h2>
-          <div class="education-row">
-            <img class="" src="images/Degree-Transparent-Background10perc.png" alt="">
-            <h3>Doctorate of Philosophy, Information Sciences (in progress)</h3>
-            <i>University of Illinois Urbana Champaign</i>
-            <p>Research Areas: Human Computer Interaction, Social Computing, Health Informatics</p>
-          </div>
-          <div class="education-row">
-            <img class="" src="" alt="">
-            <h3>Master of Public Administration</h3>
-            <i>Brook's School of Public Policy, Cornell University</i>
-            <p>Environmental Policy, Environmental Finance & Impact Investing Fellow</p>
-          </div>
-          <div class="education-row">
-            <img class="" src="" alt="">
-            <h3>Master of Finance & Control</h3>
-            <i>Department of Financial Studies, University of Delhi</i>
-            <p>Financial Econometrics, Business Statistics, Portfolio Management, Derivatives, Management Control Systems</p>
-          </div>
-          <div class="education-row">
-            <img class="" src="" alt="">
-            <h3>Bachelor of Engineering</h3>
-            <i>Rajiv Gandhi Technological University</i>
-            <p>Computer Science Engineering</p>
-          </div>
+        <div class="skill">
+          <img src="images/writing.webp" width="240" height="270" alt="" loading="lazy">
+          <h3>Writing</h3>
+          <p>Research writing, creative writing, op-ed writing</p>
         </div>
-        <hr>
-        <div class="skills">
-          <h2>My Skills.</h2>
-          <div class="skill-row">
-            <img class="" src="images/boywriting.png" alt="">
-            <h3>Writing</h3>
-            <p>Research writing, creative writing, op-ed writing</p>
-          </div>
-          <div class="skill-row">
-            <img class="" src="images/What-is-Financial-Modelling20perc.png" alt="">
-            <h3>Finance</h3>
-            <p>Financial statement analysis, financial modelling</p>
-          </div>
-          <div class="skill-row">
-            <img class="" src="images/Coding_-_Main.png" alt="">
-            <h3>Programming</h3>
-            <p>C++, Python, Visual Basic, CSS, Stata, R, SPSS</p>
-          </div>
+        <div class="skill">
+          <img src="images/finance.webp" width="367" height="230" alt="" loading="lazy">
+          <h3>Finance</h3>
+          <p>Financial and econometric modelling, financial statement analysis, market structure</p>
         </div>
-        <hr>
-        <div class="contact-me">
-          <h2>Get In Touch</h2>
-          <img class="" src="images/childfood.png" alt="">
-          <h3>If you like food as much as I do</h3>
-          <p>Or even if you don't.</p>
-          <a class="btn" href="invincible.abhinav@gmail.com">CONTACT ME</a>
+        <div class="skill">
+          <img src="images/coding.webp" width="300" height="170" alt="" loading="lazy">
+          <h3>Programming</h3>
+          <p>Python, R, Stata, SPSS, C++, Visual Basic (VBA), HTML/CSS, relational database design</p>
         </div>
       </div>
-      
-      
-      <div class="bottom-container">
-        <a class="footer-link" href="https://www.linkedin.com/in/abhinav-choudhry-98bbb723/">LinkedIn</a>
-        <a class="footer-link">ac62@illinois.edu</a>
-        <a class="footer-link">ac2639@cornell.edu</a>
-        <p>© Abhinav Choudhry.2023.</p>
-      </div>
-      
+    </section>
+
+    <hr>
+
+    <section class="contact">
+      <h2>Get In Touch</h2>
+      <img src="images/food.webp" width="319" height="364" alt="" loading="lazy">
+      <h3>If you like food as much as I do</h3>
+      <p>Or even if you don't.</p>
+      <a class="button" href="mailto:ac2639@cornell.edu">CONTACT ME</a>
+    </section>
+  </main>
+
+  <footer class="bottom-container">
+    <a class="footer-link" href="https://www.linkedin.com/in/abhinav-choudhry-98bbb723/">LinkedIn</a>
+    <a class="footer-link" href="https://scholar.google.com/citations?user=CkljGOQAAAAJ">Google Scholar</a>
+    <a class="footer-link" href="mailto:ac62@illinois.edu">ac62@illinois.edu</a>
+    <a class="footer-link" href="mailto:ac2639@cornell.edu">ac2639@cornell.edu</a>
+    <p class="copyright">© Abhinav Choudhry</p>
+  </footer>
 </body>
 </html>
