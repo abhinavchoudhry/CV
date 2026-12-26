@@ -361,6 +361,34 @@ hr {
   padding: 2.25rem 1rem 1.5rem;
 }
 
+.banner {
+  margin: -2.25rem -1rem 1.5rem;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: clamp(13rem, 38vw, 30rem);
+  object-fit: cover;
+}
+
+.picture {
+  margin: 0;
+}
+
+.picture img {
+  display: block;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+figcaption {
+  padding: 0.4rem 1rem 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
 .content {
   padding: 2.75rem 1.25rem 3.5rem;
   background-color: var(--mint);
